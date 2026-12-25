@@ -1,0 +1,64 @@
+# Haru
+
+> Journal, trackers, D-days. Haru is a calendar-first personal journal that gathers everything tied to a date — diary entries, light activity logs, and upcoming D-days — into a single beautiful timeline.
+
+- App Store: https://apps.apple.com/app/id6766732977
+- Platforms: iPhone · iPad · Mac · Free · No ads
+- Privacy policy: https://zeno-bit.github.io/haru-landing/privacy-policy.html
+- Languages: [한국어](https://zeno-bit.github.io/haru-landing/ko/), [English](https://zeno-bit.github.io/haru-landing/), [日本語](https://zeno-bit.github.io/haru-landing/ja/), [简体中文](https://zeno-bit.github.io/haru-landing/zh-Hans/), [繁體中文](https://zeno-bit.github.io/haru-landing/zh-Hant/), [Deutsch](https://zeno-bit.github.io/haru-landing/de/), [Français](https://zeno-bit.github.io/haru-landing/fr/), [Español](https://zeno-bit.github.io/haru-landing/es/), [Italiano](https://zeno-bit.github.io/haru-landing/it/), [Português](https://zeno-bit.github.io/haru-landing/pt/), [Русский](https://zeno-bit.github.io/haru-landing/ru/), [Bahasa Indonesia](https://zeno-bit.github.io/haru-landing/id/), [Bahasa Melayu](https://zeno-bit.github.io/haru-landing/ms/)
+
+## Haru — Daily Journal
+
+Journal, trackers, D-days. Haru is a calendar-first personal journal that gathers everything tied to a date — diary entries, light activity logs, and upcoming D-days — into a single beautiful timeline.
+
+- **Every record, on one screen**: Daily entries, trackers, and D-days converge on one calendar. Browse months at a glance and revisit any moment with a tap.
+- **Today's mind, in words and photos**: A one-liner like "rainy today" works just fine. Or use Markdown, voice input, and photos for richer entries.
+- **Patterns become visible in stats**: Workouts, trips, reading — accumulated logs turn into streaks, frequency analysis, monthly pace, and the "weight of records." Discover your own insights.
+- **Every upcoming day, kept close**: Anniversaries, milestones, deadlines. D-days display alongside your daily timeline so nothing slips by.
+- **Across all your devices**: Built natively for iPhone, iPad, and Mac. Start an entry on your phone, finish it on your Mac, revisit memories on iPad — everything stays in sync through iCloud, no extra setup.
+- **Private by design**: Locked with passcode and Face ID. Stored only on your device and your personal iCloud — never on our servers. Bring entries from other apps as-is, export in multiple formats.
+- Calendar-centric timeline with photo thumbnails
+- Daily activity tracker with streak and cycle analysis
+- Apple Health sync — auto-add walks, runs, yoga, and more
+- D-day tracker for the dates that matter
+- Markdown editor with voice input and photos
+- "On This Day" memories from years past
+- Native iPhone, iPad, and Mac apps with iCloud sync
+- Available in 13 languages
+
+**Privacy first**: Haru never sees your data. All entries stay on your device and your personal iCloud. No account, no tracking, no ads.
+
+- Storage: Your device + your iCloud (CloudKit) only
+- Account: No sign-up or login
+- Ads: None
+- Cross-app tracking: None (no IDFA)
+- Analytics: Anonymous · can be turned off in Settings
+- Passcode: Stored only as a SHA-256 hash in Keychain
+
+## 하루 - 오늘의 일기
+
+일기·트래커·디데이 한 곳에. 하루는 캘린더를 중심으로 모든 일자별 기록 — 일기, 가벼운 행동 기록, 다가오는 디데이 — 을 한 화면에 담는 일기 앱입니다.
+
+- **한 화면에 모든 기록을**: 일기·트래커·디데이가 캘린더 하나로 정리됩니다. 한눈에 월간 흐름을 보고, 톡 누르면 그날의 기억으로 바로 돌아갑니다.
+- **오늘의 마음을 글과 사진으로**: "오늘 비 옴" 한 줄로 메모처럼 적어도 OK. 마크다운·음성 입력·사진으로 풍부하게 남길 수도 있어요.
+- **쌓일수록 보이는 패턴**: 운동·여행·독서 같은 작은 기록도 쌓이면 의미가 됩니다. 연속 기록·주기 분석·월간 페이스·기록의 무게로 나만의 인사이트를 보여드려요.
+- **다가오는 모든 날, 가까이**: 기념일, 마일스톤, 마감. 디데이가 일상의 타임라인 옆에 함께 표시되어 놓치지 않습니다.
+- **모든 기기에서, 끊김 없이**: iPhone·iPad·Mac 모두를 위한 네이티브 앱. 폰에서 시작한 일기를 Mac에서 마무리하고, iPad에서 추억을 살펴봐도 iCloud로 자연스럽게 이어집니다. 별도 설정 없이.
+- **설계부터 안전하게**: 패스코드와 Face ID로 잠그고, 사용자 기기와 개인 iCloud에만 저장됩니다. 외부 서버 전송 없음. 다른 앱의 글을 그대로 가져오고, 다양한 형식으로 내보낼 수 있어요.
+- 캘린더 중심 타임라인 + 사진 썸네일
+- 데일리 트래커 + 연속/주기 분석
+- Apple 건강 연동 — 산책·러닝·요가 자동 기록
+- 디데이 추적 — 의미 있는 모든 날
+- 마크다운 에디터 + 음성 입력 + 사진
+- "N년 전 오늘" 회고 알림
+- iPhone·iPad·Mac 네이티브 앱 + iCloud 동기화
+- 13개 언어 지원
+
+**프라이버시 우선**: 하루는 사용자 데이터를 절대 보지 않습니다. 모든 기록은 기기와 개인 iCloud에만 저장돼요. 계정 없음, 추적 없음, 광고 없음.
+
+- 데이터 저장: 기기 + 내 iCloud(CloudKit)만
+- 계정: 가입·로그인 불필요
+- 광고: 없음
+- 크로스앱 추적: 없음 (IDFA 미사용)
+- 분석 데이터: 익명 · 설정에서 끌 수 있음
+- 패스코드: 키체인에 SHA-256 해시로만
